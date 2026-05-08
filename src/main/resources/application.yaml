@@ -1,0 +1,18 @@
+spring:
+  application:
+    name: aiagorc
+  ai:
+    openai:
+      api-key: ''
+      base-url: http://localhost:54321/v1
+      chat:
+        options:
+          model: 'qwen/qwen3-30b-a3b-2507'
+    mcp:
+      client:
+        stdio:
+          servers-configuration: classpath:mcp-servers.json
+logging:
+  level:
+    io.modelcontextprotocol: TRACE
+    org.springframework.ai: DEBUG
